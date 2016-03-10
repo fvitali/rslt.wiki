@@ -1,6 +1,6 @@
 #Welcome to the rslt wiki!
 
-This is the main page of the result wiki.
+This is the main page of the rslt wiki.
 
 To-do list:
 * Work with SPARQL 1.0 endpoint
