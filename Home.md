@@ -10,6 +10,6 @@ To-do list:
 * Write documentation
 * Create RDF template
 * Add feature to load template from external file (URL or file-system)
-* Found the way to make the 27 query to 1
+* Find the way to make the 27 queries a single one (almost done)
 
 I hope I haven't forgotten anything
