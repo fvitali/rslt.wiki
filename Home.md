@@ -11,6 +11,7 @@ To-do list:
 * Create RDF template
 * Add feature to load template from external file (URL or file-system)
 
-For angular:
-* Check bug (you know which one, it's all about Abstract)
-* Comment everything
+TODO:
+* Hide useless performed query
+* New parser (PEG with new variable)
+* Ask for timeout
