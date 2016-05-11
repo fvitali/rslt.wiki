@@ -12,4 +12,4 @@ To-do list:
 * Add feature to load template from external file (URL or file-system)
 
 TODO:
-*Show timeout code
+* Show timeout code
