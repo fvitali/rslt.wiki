@@ -12,6 +12,4 @@ To-do list:
 * Add feature to load template from external file (URL or file-system)
 
 TODO:
-* Hide useless performed query
-* New parser (PEG with new variable)
-* Ask for timeout
+*Show timeout code
